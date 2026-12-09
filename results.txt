@@ -1,0 +1,34 @@
+WARNING: GEMINI_API_KEY is not set, so the Gemini calls cannot run.
+Create a .env file with GEMINI_API_KEY=your_key and re-run for real output.
+The program still runs (no crash) and saves error placeholders to results.txt.
+
+
+======================================================================
+QUESTION: How can I reduce latency in a web app that serves ML predictions?
+======================================================================
+
+--- Decomposed sub-questions ---
+1. (decomposition failed: Expected a Runnable, callable or dict.Instead got an unsupported type: <class 'NoneType'>)
+
+--- Sub-answers ---
+1. Answer: (API error: 'NoneType' object has no attribute 'batch')
+   Steps:
+   - (could not retrieve steps)
+
+--- Final synthesis ---
+(pipeline failed: 'NoneType' object has no attribute 'invoke')
+
+======================================================================
+QUESTION: What are the best practices for securing a Python web application?
+======================================================================
+
+--- Decomposed sub-questions ---
+1. (decomposition failed: Expected a Runnable, callable or dict.Instead got an unsupported type: <class 'NoneType'>)
+
+--- Sub-answers ---
+1. Answer: (API error: 'NoneType' object has no attribute 'batch')
+   Steps:
+   - (could not retrieve steps)
+
+--- Final synthesis ---
+(pipeline failed: 'NoneType' object has no attribute 'invoke')

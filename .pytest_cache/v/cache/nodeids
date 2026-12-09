@@ -1,0 +1,5 @@
+[
+  "test_lcel_pipeline.py::test_decomposer_fallback_treats_whole_text_as_one_subquestion",
+  "test_lcel_pipeline.py::test_decomposer_returns_at_most_three_subquestions",
+  "test_lcel_pipeline.py::test_parse_numbered_subquestions_accepts_dot_and_paren"
+]
